@@ -4,5 +4,4 @@ Esta aba da Wiki é dedicada aos processos de gerenciamento de projeto que a equ
 
 
 # Quadro Kanban
-(print do quadro)
-
+![Trello](https://github.com/Grupo-AGES/Sprint1-Cambio/assets/112987626/f920623b-a085-4522-93a9-4ab94b28621d)
